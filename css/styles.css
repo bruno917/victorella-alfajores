@@ -38,3 +38,16 @@ footer{text-align:center;padding:28px 20px 100px;font-size:.9rem}
 .js .rv{opacity:0;transform:translateY(18px);transition:.8s}.js .rv.on{opacity:1;transform:none}
 @media(max-width:760px){.two{grid-template-columns:1fr;gap:36px}section{padding:56px 0}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}nav div{width:100%;gap:18px;font-size:.95rem;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
+
+/* Estilo hogareño */
+h2::after{content:"";display:block;width:110px;height:8px;margin-top:8px;border-bottom:3px dashed var(--rose)}
+.center h2::after,.quote h2::after{margin-inline:auto}
+.logo,h1{font-family:Caveat,cursive;font-style:normal}
+.logo{font-size:2rem}h1{font-size:clamp(3.3rem,8vw,6rem);line-height:1}
+header{border-bottom:0}header::after{content:"";display:block;height:10px;background:repeating-linear-gradient(90deg,var(--rose) 0 18px,var(--alt) 18px 36px)}
+.hero{background:repeating-linear-gradient(90deg,#d9a7a022 0 30px,transparent 30px 60px),repeating-linear-gradient(0deg,#d9a7a022 0 30px,transparent 30px 60px)}
+.hero .ph{border-radius:50% 50% 14px 14px/40% 40% 14px 14px;border:10px solid #fff;box-shadow:0 14px 30px #65433133}
+article{border:2px dashed var(--rose);padding:10px}article .ph{border-radius:12px}
+.pair .ph,.gal .ph{border:8px solid #fff;border-bottom-width:28px;border-radius:4px;box-shadow:0 8px 20px #00000030}
+.gal .ph:nth-child(odd),.pair .ph:first-child{transform:rotate(-1.5deg)}.gal .ph:nth-child(even),.pair .ph+.ph{transform:rotate(1.5deg)}
+.quote{background:var(--card);padding-block:44px;border-radius:12px;border:2px dashed var(--rose)}

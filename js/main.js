@@ -3,7 +3,7 @@ const DATOS = {
   whatsapp: "",   // con código de país, solo números: 598XXXXXXXX
   instagram: "",  // enlace completo del perfil
   facebook: "",   // enlace completo de la página
-  fotos: { hero:"", clasicos:"", box:"", bandeja:"", boxRegalo:"", boxAbierta:"", g1:"", g2:"", g3:"", g4:"", g5:"" }
+  fotos: { hero:"fotos/hero.jpg", clasicos:"fotos/clasicos.jpg", box:"fotos/box.jpg", bandeja:"fotos/bandeja.jpg", boxRegalo:"fotos/boxRegalo.jpg", boxAbierta:"fotos/boxAbierta.jpg", g1:"fotos/g1.jpg", g2:"fotos/g2.jpg", g3:"fotos/g3.jpg", g4:"fotos/g4.jpg", g5:"fotos/g5.jpg" }
 };
 document.documentElement.classList.add('js');
 function externo(a,url){a.href=url;a.target="_blank";a.rel="noopener"}
